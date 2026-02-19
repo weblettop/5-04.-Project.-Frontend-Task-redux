@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "Popular Brandable Domains",
+    "icon": "⭐",
+    "color": "#f9f9f9",
+    "type": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Short Domains",
+    "icon": "🔗",
+    "color": "#fff1eb",
+    "type": "short"
+  },
+  {
+    "id": 3,
+    "title": "3 Letter Domains",
+    "icon": "3️⃣",
+    "color": "#e9f7f6",
+    "type": "short"
+  },
+  {
+    "id": 4,
+    "title": "4 Letter Domains",
+    "icon": "4️⃣",
+    "color": "#eaf3ff",
+    "type": "short"
+  },
+  {
+    "id": 5,
+    "title": "One Word Domains",
+    "icon": "🌐",
+    "color": "#fbf6ec",
+    "type": "premium"
+  },
+  {
+    "id": 6,
+    "title": "Ultra Premium Domains",
+    "icon": "👑",
+    "color": "#ffefea",
+    "type": "premium"
+  },
+  {
+    "id": 7,
+    "title": "Startup Domains",
+    "icon": "🚀",
+    "color": "#eef3ff",
+    "type": "startup"
+  },
+  {
+    "id": 8,
+    "title": "Tech Domains",
+    "icon": "💻",
+    "color": "#f1f1ff",
+    "type": "tech"
+  },
+  {
+    "id": 9,
+    "title": "AI Domains",
+    "icon": "🤖",
+    "color": "#f3fdfd",
+    "type": "tech"
+  },
+  {
+    "id": 10,
+    "title": "Crypto Domains",
+    "icon": "🪙",
+    "color": "#fff6e5",
+    "type": "finance"
+  },
+  {
+    "id": 11,
+    "title": "Finance Domains",
+    "icon": "💰",
+    "color": "#f0fdf4",
+    "type": "finance"
+  },
+  {
+    "id": 12,
+    "title": "Marketing Domains",
+    "icon": "📣",
+    "color": "#fffbea",
+    "type": "marketing"
+  },
+  {
+    "id": 13,
+    "title": "Health Domains",
+    "icon": "💊",
+    "color": "#f0fff4",
+    "type": "health"
+  },
+  {
+    "id": 14,
+    "title": "Travel Domains",
+    "icon": "✈️",
+    "color": "#e6f7ff",
+    "type": "travel"
+  },
+  {
+    "id": 15,
+    "title": "Food Domains",
+    "icon": "🍔",
+    "color": "#fff0f0",
+    "type": "food"
+  },
+  {
+    "id": 16,
+    "title": "Gaming Domains",
+    "icon": "🎮",
+    "color": "#f7f7f7",
+    "type": "gaming"
+  },
+  {
+    "id": 17,
+    "title": "Education Domains",
+    "icon": "🎓",
+    "color": "#f4f6ff",
+    "type": "education"
+  },
+  {
+    "id": 18,
+    "title": "Fashion Domains",
+    "icon": "👗",
+    "color": "#fff5fb",
+    "type": "fashion"
+  },
+  {
+    "id": 19,
+    "title": "Real Estate Domains",
+    "icon": "🏠",
+    "color": "#f5fff0",
+    "type": "realestate"
+  },
+  {
+    "id": 20,
+    "title": "E-commerce Domains",
+    "icon": "🛒",
+    "color": "#f0f8ff",
+    "type": "ecommerce"
+  }
+]

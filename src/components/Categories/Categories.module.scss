@@ -1,0 +1,273 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.section {
+  padding: 80px 16px;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.subtitle {
+  color: $color-muted;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.search {
+  padding: 14px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #eee;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+
+  &:focus {
+    outline: 2px solid $color-primary;
+    outline-offset: 2px;
+    color: #5e5a5a;
+  }
+}
+
+.filterWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.filterBtn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: 5e5a5a;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  min-width: 80px;
+  flex: 0 1 auto;
+  text-align: center;
+  font-weight: 500;
+
+  &:hover {
+    background: #ddd;
+  }
+
+  &.active {
+    background: $color-primary;
+    color: #fff;
+  }
+}
+
+.gridWrapper {
+  position: relative;
+  min-height: 500px;
+  width: 100%;
+  background: transparent;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+
+  & > * {
+    width: 100%;
+    min-width: 0;
+    display: block;
+  }
+}
+
+.loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  z-index: 2;
+  border-radius: 16px;
+  backdrop-filter: blur(4px);
+}
+
+.noResults {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 80px 20px;
+  background: #f9f9f9;
+  border-radius: 16px;
+  color: #666;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+
+  p {
+    margin: 8px 0;
+  }
+
+  .noResultsIcon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .gridWrapper {
+    min-height: 400px;
+  }
+}
+
+.actions {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  min-height: 50px;
+  width: 100%;
+}
+
+.viewAllBtn {
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: none;
+  background: $color-primary;
+  color: #fff;
+  cursor: pointer;
+  flex: 1 1 220px;
+  max-width: 240px;
+  transition: all 0.2s;
+  font-weight: 500;
+  font-size: 15px;
+
+  &:hover {
+    background: $color-primary;
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.backBtn {
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: 2px solid $color-primary;
+  background: transparent;
+  color: $color-primary;
+  cursor: pointer;
+  flex: 1 1 220px;
+  max-width: 240px;
+  transition: all 0.2s;
+  font-weight: 500;
+  font-size: 15px;
+
+  &:hover {
+    background: $color-primary;
+    color: #fff;
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.pagination {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.pageBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #5e5a5a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  font-weight: 500;
+  font-size: 14px;
+
+  &:hover:not(:disabled) {
+    background: #e0e0e0;
+  }
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+
+  &.activePage {
+    background: $color-primary;
+    color: #fff;
+
+    &:hover {
+      background: $color-primary;
+    }
+  }
+}
+
+.pageInfo {
+  padding: 0 8px;
+  font-weight: 500;
+  color: #666;
+  font-size: 14px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 6px 12px;
+  margin-left: 4px;
+}
